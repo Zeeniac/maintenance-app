@@ -1,0 +1,42 @@
+/* css/base/variables.css */
+:root {
+  --bg: #F3F5F2;
+  --surface: #FFFFFF;
+  --surface-2: #E9EEEA;
+  --ink: #18211D;
+  --muted: #5B6862;
+  --line: #D6DDD8;
+  
+  --accent: #C2481B;
+  --on-accent: #FFFFFF;
+  --good: #1D7A4B;
+  --warn: #A8620A;
+  --bad: #B3261E;
+  --focus: #1B5FD0;
+
+  --f-display: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
+  --f-body: 'Instrument Sans', 'Segoe UI', system-ui, sans-serif;
+  --f-mono: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;
+
+  --r: 10px;
+  color-scheme: light;
+}
+
+/* Dark Mode otomatis */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #101412;
+    --surface: #181E1B;
+    --surface-2: #212824;
+    --ink: #E8EEEA;
+    --muted: #9AA7A1;
+    --line: #2C3531;
+    --accent: #F0885A;
+    --on-accent: #1C0E07;
+    --good: #5CC38D;
+    --warn: #E3AE55;
+    --bad: #F28B82;
+    --focus: #7FB0FF;
+    color-scheme: dark;
+  }
+}
